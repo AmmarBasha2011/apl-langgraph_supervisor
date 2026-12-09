@@ -1,20 +1,20 @@
 {
-  "name": "langgraph_supervisor",
-  "package": "langgraph-supervisor",
-  "version": "1.0.0",
-  "title": "مكتبة langgraph_supervisor — مكتبة langgraph_supervisor للغة APL للغة APL",
-  "description": "مكتبة langgraph_supervisor للغة APL. كلمات عربية للغة APL تلف حزمة langgraph_supervisor.",
-  "entry": "langgraph_supervisor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langgraph-supervisor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langgraph_supervisor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langgraph_supervisor"
+ "name": "langgraph_supervisor",
+ "package": "langgraph-supervisor",
+ "version": "1.0.0",
+ "title": "مكتبة langgraph_supervisor للغة APL",
+ "description": "مكتبة langgraph_supervisor للغة APL. كلمات عربية للغة APL تلف حزمة langgraph_supervisor.",
+ "entry": "langgraph_supervisor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langgraph-supervisor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langgraph_supervisor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langgraph_supervisor"
 }
